@@ -1,13 +1,13 @@
 {% set name = "micromagneticdata" %}
-{% set version = "0.66.0" %}
+{% set version = "0.67.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 08ed6970da08be2e0a6180cc563bad246a99ff7ccca8d6275e1cfbaee5f04644
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 982f1d150842204c6bcbc0f7a5c427068c10b23f135fb1f2729a6e4afa0c9b55
 
 build:
   noarch: python
